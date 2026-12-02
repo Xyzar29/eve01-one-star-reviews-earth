@@ -7,7 +7,7 @@ Python 3.13, standard library only.
 
 import os
 
-LINE = "One star for Earth. Checkout takes 80 years, the warranty expired at birth, and customer service just says drink water and walk it off."
+LINE = "One star for Earth. Checkout takes 80 years, the warranty expired at birth, and customer service just says drink water and walk it off, ticket closed."
 
 
 def main() -> None:
